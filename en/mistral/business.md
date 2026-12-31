@@ -1,11 +1,11 @@
 ---
-title: "3. Business system"
-description: "Case study on Mistral AI"
+title: 3. Business system
+description: Case study on Mistral AI
 published: true
-date: 2026-12-31T12:00:00.000Z
-tags: mistral, free-software
+date: '2026-12-31T12:00:00.000Z'
+tags: []
 editor: markdown
-dateCreated: 2026-12-31T12:00:00.000Z
+dateCreated: '2026-12-31T12:00:00.000Z'
 ---
 
 ## Business model

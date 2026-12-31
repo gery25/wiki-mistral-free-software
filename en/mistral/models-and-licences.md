@@ -1,11 +1,11 @@
 ---
-title: "2. Models, licences and level of openness"
-description: "Case study on Mistral AI"
+title: 2. Models, licences and level of openness
+description: Case study on Mistral AI
 published: true
-date: 2026-12-31T12:00:00.000Z
-tags: mistral, free-software
+date: '2026-12-31T12:00:00.000Z'
+tags: []
 editor: markdown
-dateCreated: 2026-12-31T12:00:00.000Z
+dateCreated: '2026-12-31T12:00:00.000Z'
 ---
 
 ## Architecture
