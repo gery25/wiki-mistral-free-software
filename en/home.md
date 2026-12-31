@@ -1,18 +1,19 @@
 ---
-title: "Mistral AI: how open is an open AI company?"
-description: "Case study on Mistral AI"
+title: 'Mistral AI: how open is an open AI company?'
+description: Case study on Mistral AI
 published: true
-date: 2026-12-31T12:00:00.000Z
-tags: mistral, free-software
+date: '2026-12-31T12:23:30.259Z'
+tags: []
 editor: markdown
-dateCreated: 2026-12-31T12:00:00.000Z
+dateCreated: '2026-12-31T12:00:00.000Z'
 ---
 
 Case study of a FOSS project (BlocV, activity 5) · Libre Software Engineering 2026/27 · Universitat de Lleida
 
-Authors: [Group member names]
+Authors: Gerard Safont Catena, Carla Sales Alegre, Sajra Mušanović
 
-Data retrieved on 31 December 2026 unless another date is given.
+
+Data retrieved on 31 December 2026.
 
 ## Contents
 
